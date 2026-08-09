@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sean Tutors | Student-to-Student Learning</title>
+
+<meta
+    name="description"
+    content="Sean Tutors is a student-run tutoring service offering affordable lessons in guitar, school subjects, and Rubik's Cube skills. Made by a student, made for students."
+>
+
+<link
+    rel="icon"
+    type="image/png"
+    href="logo.png"
+>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: #111;
+    color: white;
+    padding: 15px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    color: #00d9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #111,
+            #163b45
+        );
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hero-highlights {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.hero-highlight {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 10px 16px;
+    border-radius: 20px;
+}
+
+.button {
+    display: inline-block;
+
+    background: #00d9ff;
+    color: #111;
+
+    padding: 14px 25px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-text {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.about-card {
+    background: #f5f7fa;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+}
+
+.about-card .emoji {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+
+/* SUBJECT CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    width: 270px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+
+/* PRICING */
+
+.price-card {
+    background: white;
+
+    max-width: 400px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+}
+
+.price {
+    font-size: 42px;
+
+    font-weight: bold;
+
+    margin: 15px 0;
+
+    color: #00a8c6;
+}
+
+
+/* BOOKING */
+
+#booking {
+    background: #e9faff;
+}
+
+form {
+    background: white;
+
+    max-width: 520px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+}
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* TIME */
+
+.time-label {
+    display: block;
+
+    text-align: left;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.time-help {
+    background: #eef7ff;
+
+    border: 1px solid #b8ddff;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    text-align: left;
+
+    font-weight: bold;
+}
+
+input[type="time"] {
+    cursor: pointer;
+}
+
+
+/* TIMEZONE */
+
+.timezone-notice {
+
+    background: #e8f7ee;
+
+    border: 1px solid #9bd5b0;
+
+    border-radius: 10px;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    text-align: left;
+}
+
+.timezone-notice strong {
+    color: #18733b;
+}
+
+
+/* PAYMENT */
+
+.payment-policy {
+
+    background: #fff3cd;
+
+    border: 2px solid #ffc107;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    text-align: left;
+
+    font-size: 17px;
+}
+
+.payment-policy h3 {
+
+    text-align: center;
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+}
+
+
+/* HIRING */
+
+#hiring {
+    background: white;
+}
+
+.hiring-card {
+
+    max-width: 800px;
+
+    margin: auto;
+
+    background: #f5f7fa;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+
+    text-align: left;
+}
+
+.hiring-card h3 {
+
+    text-align: center;
+
+    font-size: 26px;
+
+    margin-bottom: 20px;
+
+    color: #00a8c6;
+}
+
+.hiring-highlight {
+
+    background: #e8faff;
+
+    border: 2px solid #00d9ff;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin: 20px 0;
+
+    text-align: center;
+
+    font-size: 18px;
+}
+
+.hiring-important {
+
+    background: #fff3cd;
+
+    border: 2px solid #ffc107;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin: 20px 0;
+
+}
+
+.hiring-list {
+
+    margin: 15px 0 15px 25px;
+
+}
+
+.hiring-list li {
+
+    margin-bottom: 10px;
+
+}
+
+.priority-email {
+
+    background: #e8f7ee;
+
+    border: 2px solid #9bd5b0;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin-top: 20px;
+
+}
+
+.priority-facebook {
+
+    background: #eef7ff;
+
+    border: 2px solid #b8ddff;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin-top: 12px;
+
+}
+
+
+/* BUTTON */
+
+button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    background: #00d9ff;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00b8d9;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    background: #111;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<h2>📚 Sean Tutors</h2>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#subjects">Subjects</a>
+<a href="#pricing">Pricing</a>
+<a href="#hiring">Hiring</a>
+<a href="#booking">Book</a>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>
+📚 Sean Tutors
+</h1>
+
+<p>
+Learn • Practice • Improve 🚀
+</p>
+
+<div class="hero-description">
+
+<p>
+<strong>
+Made by a student, made for students.
+</strong>
+</p>
+
+<p>
+Sean Tutors is a student-run tutoring service
+created to give students opportunities to learn,
+practice their skills, and help other students
+grow in a friendly environment.
+</p>
+
+</div>
+
+
+<div class="hero-highlights">
+
+<div class="hero-highlight">
+🎓 Student-founded
+</div>
+
+<div class="hero-highlight">
+🤝 Student-to-student
+</div>
+
+<div class="hero-highlight">
+👨‍👩‍👧 Family-friendly
+</div>
+
+<div class="hero-highlight">
+💡 Affordable learning
+</div>
+
+</div>
+
+
+<a
+class="button"
+href="#booking"
+>
+Book a Tutor
+</a>
+
+</div>
+
+</header>
+
+
+<!-- ABOUT -->
+
+<section
+id="about"
+class="about"
+>
+
+<h2>
+🌟 About Sean Tutors
+</h2>
+
+<div class="about-content">
+
+<p class="about-text">
+
+Sean Tutors was created with a simple idea:
+<strong>
+students can learn from other students.
+</strong>
+
+We want to create opportunities for students
+to share their skills while helping other students
+learn something new.
+
+Our goal is to keep tutoring
+<strong>
+friendly, affordable, and family-friendly.
+</strong>
+
+</p>
+
+
+<div class="about-cards">
+
+
+<div class="about-card">
+
+<div class="emoji">
+🎓
+</div>
+
+<h3>
+Student Opportunity
+</h3>
+
+<p>
+Students can develop their skills
+by helping other students learn.
+</p>
+
+</div>
+
+
+<div class="about-card">
+
+<div class="emoji">
+🤝
+</div>
+
+<h3>
+Learn Together
+</h3>
+
+<p>
+A friendly environment where
+students can learn from one another.
+</p>
+
+</div>
+
+
+<div class="about-card">
+
+<div class="emoji">
+👨‍👩‍👧
+</div>
+
+<h3>
+Family-Friendly
+</h3>
+
+<p>
+A learning service designed
+to be welcoming and appropriate
+for families.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SUBJECTS -->
+
+<section id="subjects">
+
+<h2>
+What We Teach
+</h2>
+
+<div class="cards">
+
+
+<div class="card">
+
+<div class="emoji">🎸</div>
+
+<h3>Guitar</h3>
+
+<p>
+Learn chords, strumming,
+technique, and songs.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="emoji">📚</div>
+
+<h3>School</h3>
+
+<p>
+Get help understanding
+school lessons and homework.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="emoji">🧩</div>
+
+<h3>Rubik's Cube</h3>
+
+<p>
+Learn how to solve the cube
+and improve your speed.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing">
+
+<h2>
+Pricing
+</h2>
+
+<div class="price-card">
+
+<h3>
+Tutoring Session
+</h3>
+
+<div class="price">
+₱150
+</div>
+
+<p>
+per 30 minutes
+</p>
+
+<br>
+
+<p>
+All sessions currently follow
+the same base price.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- HIRING -->
+
+<section id="hiring">
+
+<h2>
+🎓 We're Hiring Student Tutors!
+</h2>
+
+<div class="hiring-card">
+
+<h3>
+Join Sean Tutors
+</h3>
+
+<p>
+Sean Tutors is currently looking for students
+who are confident and skilled in at least
+<strong>one of our three tutoring subjects.</strong>
+</p>
+
+
+<div class="hiring-highlight">
+
+<strong>
+💰 Earn 65% of the earnings from every lesson you teach!
+</strong>
+
+<br>
+
+For a ₱150 lesson, the tutor receives
+<strong>₱97.50.</strong>
+
+</div>
+
+
+<ul class="hiring-list">
+
+<li>
+🎸 <strong>Guitar:</strong>
+You should be able to confidently teach
+basic guitar skills, chords, strumming, and technique.
+</li>
+
+<li>
+📚 <strong>School:</strong>
+You should be confident helping other students
+understand school lessons and homework.
+</li>
+
+<li>
+🧩 <strong>Rubik's Cube:</strong>
+You should be able to teach students how to solve
+the cube and help them improve their solving skills.
+</li>
+
+</ul>
+
+
+<div class="hiring-important">
+
+<strong>
+📈 About the pay:
+</strong>
+
+<br><br>
+
+Tutors receive 65% of the earnings from
+each lesson they teach. Based on actual tutoring
+hours, this rate can be above the applicable
+minimum-wage hourly equivalent.
+
+<br><br>
+
+<strong>
+⚠️ Employment arrangements and legal requirements
+will depend on the tutor's status and applicable law.
+</strong>
+
+</div>
+
+
+<h3>
+🕐 Flexible Hours
+</h3>
+
+<p>
+You can choose the days and times you are available.
+Sean Tutors offers flexible scheduling so you can work
+around school and other responsibilities.
+</p>
+
+
+<div class="priority-email">
+
+<strong>
+📧 PRIORITY #1 — EMAIL
+</strong>
+
+<br><br>
+
+If you want to apply, send an email to:
+
+<br>
+
+<strong>
+seansskillstutor@gmail.com
+</strong>
+
+<br><br>
+
+Please include:
+
+<ul class="hiring-list">
+
+<li>
+Your name
+</li>
+
+<li>
+Your age/grade
+</li>
+
+<li>
+Which subject(s) you can teach
+</li>
+
+<li>
+Your available days and hours
+</li>
+
+<li>
+A short introduction
+</li>
+
+<li>
+🎥 A video example showing your skills
+or demonstrating what you can teach
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="priority-facebook">
+
+<strong>
+📱 PRIORITY #2 — FACEBOOK
+</strong>
+
+<br><br>
+
+You may also contact Sean Tutors through
+Facebook if email is not available.
+
+<br><br>
+
+<strong>
+Email applications will be reviewed first.
+</strong>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- BOOKING -->
+
+<section id="booking">
+
+<h2>
+📅 Book a Tutor
+</h2>
+
+<p>
+Choose your subject, date,
+and preferred time.
+</p>
+
+<br>
+
+
+<form
+action="https://formsubmit.co/seansskillstutor@gmail.com"
+method="POST"
+>
+
+
+<!-- FORM SETTINGS -->
+
+<input
+type="hidden"
+name="_subject"
+value="🎓 New Sean Tutors Booking"
+/>
+
+<input
+type="hidden"
+name="_template"
+value="table"
+/>
+
+<input
+type="hidden"
+name="_captcha"
+value="true"
+/>
+
+
+<!-- CUSTOMER NAME -->
+
+<input
+type="text"
+name="Name"
+placeholder="Your name"
+required
+>
+
+
+<!-- CUSTOMER EMAIL -->
+
+<input
+type="email"
+name="Email"
+placeholder="Your email"
+required
+>
+
+
+<!-- SUBJECT -->
+
+<select
+id="subject"
+name="Subject"
+required
+>
+
+<option value="">
+Choose a subject
+</option>
+
+<option value="Guitar">
+🎸 Guitar
+</option>
+
+<option value="School">
+📚 School
+</option>
+
+<option value="Rubiks Cube">
+🧩 Rubik's Cube
+</option>
+
+</select>
+
+
+<!-- DATE -->
+
+<label
+class="time-label"
+for="date"
+>
+📅 Preferred Date
+</label>
+
+<input
+type="date"
+id="date"
+name="Date"
+required
+>
+
+
+<!-- TIMEZONE NOTICE -->
+
+<div class="timezone-notice">
+
+🇵🇭 <strong>Philippine Time (PHT)</strong>
+
+<br>
+
+All appointment times are based on
+Philippine Time (UTC+8).
+
+<br>
+
+Please make sure you select your time
+according to Philippine Time.
+
+</div>
+
+
+<!-- TIME -->
+
+<label
+class="time-label"
+for="time"
+>
+⏰ Preferred Time
+</label>
+
+<div class="time-help">
+
+🕕 Available every day from
+<strong>6:00 AM – 10:00 PM PHT</strong>.
+
+<br>
+
+⏱️ Sessions are 30 minutes.
+
+</div>
+
+<input
+type="time"
+id="time"
+name="Preferred Time (PHT)"
+min="06:00"
+max="22:00"
+step="1800"
+required
+>
+
+
+<!-- MESSAGE -->
+
+<textarea
+name="Message"
+placeholder="Anything the tutor should know?"
+></textarea>
+
+
+<!-- PAYMENT POLICY -->
+
+<div class="payment-policy">
+
+<h3>
+💳 PAYMENT & GOOGLE MEET
+</h3>
+
+<p>
+<strong>
+💰 ₱150 per 30-minute session.
+</strong>
+</p>
+
+<p>
+📅 First, submit your appointment request.
+</p>
+
+<p>
+✅ We will confirm your requested schedule first.
+</p>
+
+
+<div style="
+    background: #fff;
+    border: 3px solid #00a8c6;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: center;
+">
+
+<p style="
+    font-size: 19px;
+    font-weight: bold;
+    color: #007c91;
+">
+📧 IMPORTANT
+</p>
+
+<p>
+<strong>
+Wait for a reply in your email.
+</strong>
+</p>
+
+<p>
+We will send you the code/link
+to join the Google Meet.
+</p>
+
+</div>
+
+
+<p>
+💳 <strong>
+Payment will be made when you are in
+the Google Meet session.
+</strong>
+</p>
+
+<p>
+⚠️ Please wait for our email confirmation
+before joining the session.
+</p>
+
+</div>
+
+
+<!-- SUBMIT -->
+
+<button type="submit">
+
+📩 Request Appointment
+
+</button>
+
+
+</form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Sean Tutors
+</p>
+
+<p>
+Made by a student, made for students.
+</p>
+
+</footer>
+
+
+<script>
+
+/*
+==================================================
+PHILIPPINE TIME
+==================================================
+*/
+
+function getPhilippineDate() {
+
+    const now =
+        new Date();
+
+    const philippinesTime =
+        new Date(
+            now.toLocaleString(
+                "en-US",
+                {
+                    timeZone:
+                        "Asia/Manila"
+                }
+            )
+        );
+
+    return philippinesTime;
+
+}
+
+
+/*
+==================================================
+PREVENT PAST DATES
+USING PHILIPPINE TIME
+==================================================
+*/
+
+const date =
+    document.getElementById("date");
+
+
+const philippinesNow =
+    getPhilippineDate();
+
+
+const year =
+    philippinesNow.getFullYear();
+
+
+const month =
+    String(
+        philippinesNow.getMonth() + 1
+    ).padStart(2, "0");
+
+
+const day =
+    String(
+        philippinesNow.getDate()
+    ).padStart(2, "0");
+
+
+date.min =
+    `${year}-${month}-${day}`;
+
+
+/*
+==================================================
+TIME VALIDATION
+==================================================
+
+6:00 AM - 10:00 PM PHT
+
+30-minute intervals
+
+==================================================
+*/
+
+const time =
+    document.getElementById("time");
+
+
+time.addEventListener(
+    "change",
+    function () {
+
+        if (!time.value) {
+            return;
+        }
+
+
+        const parts =
+            time.value
+                .split(":")
+                .map(Number);
+
+
+        const hours =
+            parts[0];
+
+        const minutes =
+            parts[1];
+
+
+        const totalMinutes =
+            hours * 60 + minutes;
+
+
+        const minimum =
+            6 * 60;
+
+
+        const maximum =
+            22 * 60;
+
+
+        if (
+            totalMinutes < minimum ||
+            totalMinutes > maximum
+        ) {
+
+            alert(
+                "🇵🇭 Please choose a time between 6:00 AM and 10:00 PM Philippine Time."
+            );
+
+            time.value = "";
+
+            return;
+        }
+
+
+        if (
+            minutes !== 0 &&
+            minutes !== 30
+        ) {
+
+            alert(
+                "⏱️ Please choose a time in 30-minute intervals."
+            );
+
+            time.value = "";
+
+        }
+
+    }
+);
+
+
+/*
+==================================================
+ADD PHILIPPINE TIME TO EMAIL
+==================================================
+*/
+
+const form =
+    document.querySelector("form");
+
+
+form.addEventListener(
+    "submit",
+    function () {
+
+        let timezoneField =
+            document.getElementById(
+                "timezoneField"
+            );
+
+
+        if (!timezoneField) {
+
+            timezoneField =
+                document.createElement(
+                    "input"
+                );
+
+            timezoneField.type =
+                "hidden";
+
+            timezoneField.name =
+                "Time Zone";
+
+            timezoneField.id =
+                "timezoneField";
+
+            form.appendChild(
+                timezoneField
+            );
+
+        }
+
+
+        timezoneField.value =
+            "Philippine Time (PHT) — UTC+8";
+
+    }
+);
+
+</script>
+
+
+</body>
+
+</html>
